@@ -57,30 +57,3 @@ code, samp,
 Vendor-prefixed attributes should always be built using a cross-browser
 compatible mixin in the includes/xbrowser.scss file. Vendor prefixes
 should never appear in the main code.
-
-### Javascript
-
-We generally follow the [Google Javascript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml).
-This means the following:
-
-* Use only spaces, and indent 2 spaces at a time.
-* Keep lines within 80 characters.
-* Use camelCase for function and variable names, CapitalCase for class names,
-  and ALL_CAPS_WITH_UNDERSCORES for constants.
-* Use apostrophes ('), not quotation marks (").
-
-We have one major exception to Google's style guide:
-
-* Use [Stroustrup style](http://en.wikipedia.org/wiki/Indent_style#Variant:_Stroustrup)
-  with regard to braces.
-
-Also, all code should start with 'use strict' magic, which should always
-be placed in a context of its own, not at the top of a file.
-  
-Example:
-```javascript
-// to be written someday
-```
-
-The Google style guide covers many more scenarios, so it's good to give
-it a read when working on the JS part of the framework.
